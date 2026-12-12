@@ -157,3 +157,9 @@
 [submodule "effect_baking"]
 	path = effect_baking
 	url = git@github.com:jai-toolbox/effect_baking.git
+[submodule "input"]
+	path = input
+	url = git@github.com:jai-toolbox/input.git
+[submodule "index_pool"]
+	path = index_pool
+	url = git@github.com:jai-toolbox/index_pool.git
